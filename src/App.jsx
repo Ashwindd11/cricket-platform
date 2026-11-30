@@ -1,5 +1,13 @@
 import PlayerProfile from './components/PlayerProfile';
+import RegisterForm from './components/RegisterForm';
 
 export default function App() {
-  return <PlayerProfile />;
+  return (
+    <div>
+      <div className="container pt-4">
+        <RegisterForm />
+      </div>
+      <PlayerProfile />
+    </div>
+  );
 }
