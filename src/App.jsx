@@ -1,5 +1,6 @@
 import PlayerProfile from './components/PlayerProfile';
 import RegisterForm from './components/RegisterForm';
+import TeamProfile from './components/TeamProfile';
 
 export default function App() {
   return (
@@ -8,6 +9,7 @@ export default function App() {
         <RegisterForm />
       </div>
       <PlayerProfile />
+      <TeamProfile />
     </div>
   );
 }

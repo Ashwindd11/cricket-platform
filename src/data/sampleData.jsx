@@ -32,3 +32,15 @@ export const aiAnalysis = {
     "Work on rotating the strike.",
   ],
 };
+export const team = {
+  name: "Thunder XI",
+  captain: "Arjun Kumar",
+  founded: 2019,
+  homeGround: "Local Sports Ground",
+  players: [
+    { name: "Arjun Kumar", role: "All-rounder", battingStyle: "Right-handed", bowlingStyle: "Off-spin" },
+    { name: "Ravi Shankar", role: "Batter", battingStyle: "Left-handed", bowlingStyle: "Fast" },
+    { name: "Karthik Raj", role: "Bowler", battingStyle: "Right-handed", bowlingStyle: "Fast" },
+    { name: "Vignesh M", role: "Wicket-keeper", battingStyle: "Right-handed", bowlingStyle: "None" },
+  ],
+};
