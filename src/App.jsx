@@ -1,6 +1,7 @@
 import PlayerProfile from './components/PlayerProfile';
 import RegisterForm from './components/RegisterForm';
 import TeamProfile from './components/TeamProfile';
+import MatchScorer from './components/MatchScorer';
 
 export default function App() {
   return (
@@ -10,6 +11,7 @@ export default function App() {
       </div>
       <PlayerProfile />
       <TeamProfile />
+      <MatchScorer />
     </div>
   );
 }

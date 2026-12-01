@@ -44,3 +44,20 @@ export const team = {
     { name: "Vignesh M", role: "Wicket-keeper", battingStyle: "Right-handed", bowlingStyle: "None" },
   ],
 };
+export const match = {
+  id: 1,
+  date: "2026-11-15",
+  venue: "Local Sports Ground",
+  teamA: "Thunder XI",
+  teamB: "Lightning Strikers",
+  overs: 20,
+  result: "Thunder XI won by 12 runs",
+  deliveries: [
+    { over: 1, ball: 1, batter: "Arjun Kumar", bowler: "Sanjay P", bowlerStyle: "Fast", runs: 0, dismissal: null },
+    { over: 1, ball: 2, batter: "Arjun Kumar", bowler: "Sanjay P", bowlerStyle: "Fast", runs: 4, dismissal: null },
+    { over: 1, ball: 3, batter: "Arjun Kumar", bowler: "Sanjay P", bowlerStyle: "Fast", runs: 1, dismissal: null },
+    { over: 1, ball: 4, batter: "Arjun Kumar", bowler: "Sanjay P", bowlerStyle: "Fast", runs: 0, dismissal: "Bowled" },
+    { over: 1, ball: 5, batter: "Ravi Shankar", bowler: "Sanjay P", bowlerStyle: "Fast", runs: 2, dismissal: null },
+    { over: 1, ball: 6, batter: "Ravi Shankar", bowler: "Sanjay P", bowlerStyle: "Fast", runs: 6, dismissal: null },
+  ],
+};
