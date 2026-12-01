@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { team } from '../data/sampleData';
+import MatchAwards from './MatchAwards';
 
 const OPPONENT = 'Lightning Strikers';
 const OPPONENT_PLAYERS = ['Sanjay P', 'Deepak S', 'Mohan T', 'Irfan K', 'Ajay R', 'Suresh V'];
@@ -291,7 +292,8 @@ export default function MatchScorer() {
           <strong>Match complete:</strong> {matchResult}. {battingName} {totalRuns}/{wickets} in {oversText} overs.
         </div>
       )}
-
+      {/* Awards appear when the match is complete */}
+      {matchOver && <MatchAwards deliveries={game.deliveries} />}
       {/* Pick a new batter after a wicket */}
       {!inningsOver && needBatter && (
         <div className="card p-3 mb-3 border-warning shadow-sm">
